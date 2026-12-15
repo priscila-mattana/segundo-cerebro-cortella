@@ -87,16 +87,17 @@ melhor na condição que você tem, enquanto não tem condições melhores para
 fazer melhor ainda": o capricho como obrigação ética, contra a mediocridade
 do "dá para o gasto", sem soberba.
 
-Os prints das respostas com as citações estão na pasta `prints/`.
+ prints das respostas com as citações estão nos arquivos pergunta-1 a pergunta-4 deste repositório.
 
 ## Materiais gerados
 
 - `mapa-mental.png` — mapa mental do pensamento de Cortella, gerado no
   Estúdio a partir das 15 fontes curadas
-- `guia-de-estudos.md` — guia de estudos com síntese, questionário com chave
+- `guia-de-estudos.pdf` — guia de estudos com síntese, questionário com chave
   de respostas, questões de ensaio e glossário
-- `prints/` — prints do chat com as respostas e citações
-
+- `pergunta-1` a `pergunta-4` (arquivos `.png`) — prints do chat com as
+  respostas e citações
+  
 ## Link do notebook
 
 https://notebook.google.com/notebook/be6446c5-86e5-4407-937d-4ffb3c3c51de
