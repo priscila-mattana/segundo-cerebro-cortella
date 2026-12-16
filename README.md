@@ -95,6 +95,11 @@ do "dá para o gasto", sem soberba.
   Estúdio a partir das 15 fontes curadas
 - `guia-de-estudos.pdf` — guia de estudos com síntese, questionário com chave
   de respostas, questões de ensaio e glossário
+- `resumo-audio.mp3` — resumo em áudio sobre como encontrar o próprio
+  propósito, gerado no Estúdio a partir das 15 fontes curadas
+- `resumo-video.mp4` — resumo em vídeo sobre como vencer a mediocridade e
+  fazer o melhor possível nas condições que se tem, gerado no Estúdio a
+  partir das 15 fontes curadas
 - `pergunta-1` a `pergunta-4` (arquivos `.png`) — prints do chat com as
   respostas e citações
   
