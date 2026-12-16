@@ -97,9 +97,8 @@ do "dá para o gasto", sem soberba.
   de respostas, questões de ensaio e glossário
 - `resumo-audio.mp3` — resumo em áudio sobre como encontrar o próprio
   propósito, gerado no Estúdio a partir das 15 fontes curadas
-- `resumo-video.mp4` — resumo em vídeo sobre como vencer a mediocridade e
-  fazer o melhor possível nas condições que se tem, gerado no Estúdio a
-  partir das 15 fontes curadas
+- `resumo-video.mp4` — vídeo curto “A Lógica Prática para Criar Seu
+  Propósito”, gerado no Estúdio a partir das 15 fontes curadas
 - `pergunta-1` a `pergunta-4` (arquivos `.png`) — prints do chat com as
   respostas e citações
   
