@@ -95,13 +95,14 @@ do "dá para o gasto", sem soberba.
   Estúdio a partir das 15 fontes curadas
 - `guia-de-estudos.pdf` — guia de estudos com síntese, questionário com chave
   de respostas, questões de ensaio e glossário
-- `resumo-audio.mp3` — resumo em áudio sobre como encontrar o próprio
+- `resumo-audio.m4a` — resumo em áudio sobre como encontrar o próprio
   propósito, gerado no Estúdio a partir das 15 fontes curadas
-- `resumo-video.mp4` — vídeo curto “A Lógica Prática para Criar Seu
-  Propósito”, gerado no Estúdio a partir das 15 fontes curadas
+- `resumo-video-a-logica-pratica-para-criar-seu-proposito.mp4` — vídeo curto
+  “A Lógica Prática para Criar Seu Propósito”, gerado no Estúdio a partir
+  das 15 fontes curadas
 - `pergunta-1` a `pergunta-4` (arquivos `.png`) — prints do chat com as
   respostas e citações
-  
+
 ## Link do notebook
 
 https://notebook.google.com/notebook/be6446c5-86e5-4407-937d-4ffb3c3c51de
